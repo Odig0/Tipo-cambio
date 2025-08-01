@@ -1,0 +1,17 @@
+{
+  "name": "tipo_cambio",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "functions-framework --target=p2pPrice --port=8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "@google-cloud/functions-framework": "^3.3.0"
+  }
+}

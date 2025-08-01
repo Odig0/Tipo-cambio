@@ -1,0 +1,36 @@
+# Node modules
+/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+/dist
+/build
+
+# Dependency directories
+/bower_components
+
+# VSCode settings
+.vscode/
+
+# Test coverage
+/coverage/
+
+# Package lock files (if you use yarn, you may want to ignore yarn.lock)
+/package-lock.json
+/yarn.lock
+
+# Other specific files or directories you might want to ignore:
+*.log
